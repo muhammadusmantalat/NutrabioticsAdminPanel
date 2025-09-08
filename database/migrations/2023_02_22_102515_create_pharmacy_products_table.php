@@ -15,9 +15,9 @@ class CreatePharmacyProductsTable extends Migration
     {
         Schema::create('pharmacy_products', function (Blueprint $table) {
             $table->id();
-            $table->bigInteger('pharmacy_id')->unsigned();
+            $table->unsignedBigInteger('pharmacy_id');
             $table->foreign('pharmacy_id')->references('id')->on('pharmacies')->onDelete('cascade');
-            $table->bigInteger('product_id')->unsigned();
+            $table->unsignedBigInteger('product_id');
             $table->foreign('product_id')->references('id')->on('products')->onDelete('cascade');
             $table->timestamps();
         });
