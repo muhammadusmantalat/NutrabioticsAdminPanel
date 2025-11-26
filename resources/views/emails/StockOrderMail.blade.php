@@ -1,6 +1,6 @@
 @component('mail::message')
 <div style="align-items: center">
-    <img src="https://ranglerzclients.pw/nutrabiotics/public/admin/assets/images/newlogo.jpeg" alt="App Icon"
+    <img src="https://admin.nutrabioticsapp.com/public/admin/assets/images/newlogo.jpeg" alt="App Icon"
         style="vertical-align: middle;margin-bottom: -3px;height: 80px;margin-bottom: 35px">
     <h3>Welcome to Nutrabiotics</h3>
     Dear Admin!,

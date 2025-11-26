@@ -226,7 +226,7 @@ class OrderController extends Controller
             $totalCommission = $order->orderItems->sum('commission');
             $pharmacy = $order->pharmacy;
             $pharmacy->balance += $totalCommission;
-            $pharmacy->save();
+            $pharmacy->save();  
         }
 
         $coupon = $order->code;

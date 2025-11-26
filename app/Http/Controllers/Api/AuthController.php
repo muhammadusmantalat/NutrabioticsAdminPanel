@@ -205,7 +205,7 @@ class AuthController extends Controller
     }
 
     public function dealNotification()
-    {
+    {   
         $notification = Notification::where('type', 'user')->where('title', 'Deal')->orderBy('created_at', 'DESC')->get();
         return $this->sendSuccess('Deal Notification', compact('notification'));
     }

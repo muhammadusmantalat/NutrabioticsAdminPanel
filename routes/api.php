@@ -30,7 +30,7 @@ Route::group(['namespace' => 'Api'], function () {
     Route::get('seen-notification/{id}', 'AuthController@seenNotification');
     Route::get('country', 'AuthController@getcountry');
 
-
+     
     // Category
     Route::get('category', 'ProductController@getCategory');
     Route::get('subcategory/{category_id}', 'ProductController@getSubCategory');

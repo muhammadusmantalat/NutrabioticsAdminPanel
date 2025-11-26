@@ -138,7 +138,7 @@ class AdminController extends Controller
         ];
         if (Admin::where('email', $request->email)->update($tags_data)) {
             DB::table('password_resets')->where('email', $request->email)->delete();
-            return redirect('admin');
+                        return redirect('/admin-login')->with('message', 'Password Updated Successfully');
         }
     }
     public function logout()
